@@ -28,3 +28,6 @@ Ordonnance sur la protection de l'air ([fedlex](https://www.fedlex.admin.ch/eli/
 <a href="../../fichiers/fiche_technique_pendillard_agridea.pdf" target="_blank">Fiche technique Agridea</a> (<a href="https://www.cnav.ch/File/1478/M%C3%A9thodes%20d'%C3%A9pandage%20r%C3%A9duisant%20les%20%C3%A9missions.pdf" target="_blank">source</a>)
 
 
+<h2 id="autres">Autres infos sur la fertilisation</h2>
+
+<a href="https://www.agroscope.admin.ch/fr/principes-de-la-fertilisation-des-cultures-agricoles-en-suisse-prif" target="_blank">Principes de la fertilisation des cultures agricoles en Suisse (PRIF)</a>
